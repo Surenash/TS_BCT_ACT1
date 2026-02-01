@@ -1,0 +1,44 @@
+================================================================================
+BCT TIME SERIES ANALYSIS - COMPREHENSIVE MODEL COMPARISON REPORT
+================================================================================
+
+MODELS TESTED:
+--------------------------------------------------------------------------------
+  • ARIMA
+  • SARIMA
+  • Exponential Smoothing: holts_linear, holts_damped, winters_additive, winters_multiplicative
+  • Machine Learning: Random Forest
+  • Deep Learning: LSTM, GRU, Bi-LSTM
+
+PERFORMANCE COMPARISON:
+--------------------------------------------------------------------------------
+                 Model             Type         RMSE          MAE      MAPE        R²           AIC           BIC
+         Random Forest Machine Learning  3131.937735  2224.914052  1.997789  0.935038           N/A           N/A
+          Holts Damped      Statistical 11867.109651 10657.501715 10.553135 -0.000208  12980.901597  13004.784132
+                SARIMA      Statistical 11867.175561 10656.291195 10.552547 -0.000219  15429.587623   15439.13607
+                 ARIMA      Statistical 11867.397263 10653.124650 10.550988 -0.000257           N/A           N/A
+                  LSTM    Deep Learning 14542.518014 11261.281543 12.044197 -0.543561           N/A           N/A
+               Bi-LSTM    Deep Learning 14682.593998 11115.780078 11.880581 -0.573440           N/A           N/A
+                   GRU    Deep Learning 15041.535549 11362.240381 12.150894 -0.651311           N/A           N/A
+Winters Multiplicative      Statistical 17561.658110 13896.066362 14.471797 -1.190441  12992.643386  13155.044624
+      Winters Additive      Statistical 22096.500473 16474.517248 17.470290 -2.467748  13054.178335  13216.579573
+          Holts Linear      Statistical 22353.140374 16708.280933 17.710518 -2.548768  12995.246275  13014.352303
+
+BEST MODEL:
+--------------------------------------------------------------------------------
+Model: Random Forest
+Type: Machine Learning
+RMSE: 3131.94
+MAE: 2224.91
+MAPE: 2.00%
+R²: 0.9350
+
+JUSTIFICATION:
+--------------------------------------------------------------------------------
+The Random Forest model was selected based on comprehensive evaluation
+across multiple performance metrics including RMSE (Root Mean Squared Error),
+MAE (Mean Absolute Error), MAPE (Mean Absolute Percentage Error), and
+R² (coefficient of determination). The model demonstrated the best overall
+performance when considering all evaluation criteria.
+
+================================================================================
